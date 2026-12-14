@@ -1,0 +1,63 @@
+[submodule "Usb"]
+	path = Usb
+	url = https://github.com/Embedbits/Bsp-Mcal-Usb.git
+[submodule "Usart"]
+	path = Usart
+	url = https://github.com/Embedbits/Bsp-Mcal-Usart.git
+[submodule "Dma"]
+	path = Dma
+	url = https://github.com/Embedbits/Bsp-Mcal-Dma.git
+[submodule "Rcc"]
+	path = Rcc
+	url = https://github.com/Embedbits/Bsp-Mcal-Rcc.git
+[submodule "Spi"]
+	path = Spi
+	url = https://github.com/Embedbits/Bsp-Mcal-Spi.git
+[submodule "Iwdg"]
+	path = Iwdg
+	url = https://github.com/Embedbits/Bsp-Mcal-Iwdg.git
+[submodule "Crc"]
+	path = Crc
+	url = https://github.com/Embedbits/Bsp-Mcal-Crc.git
+[submodule "Can"]
+	path = Can
+	url = https://github.com/Embedbits/Bsp-Mcal-Can.git
+[submodule "Rtc"]
+	path = Rtc
+	url = https://github.com/Embedbits/Bsp-Mcal-Rtc.git
+[submodule "Flash"]
+	path = Flash
+	url = https://github.com/Embedbits/Bsp-Mcal-Flash.git
+[submodule "DbgMcu"]
+	path = DbgMcu
+	url = https://github.com/Embedbits/Bsp-Mcal-DbgMcu.git
+[submodule "Pwr"]
+	path = Pwr
+	url = https://github.com/Embedbits/Bsp-Mcal-Pwr.git
+[submodule "Adc"]
+	path = Adc
+	url = https://github.com/Embedbits/Bsp-Mcal-Adc.git
+[submodule "Core"]
+	path = Core
+	url = https://github.com/Embedbits/Bsp-Mcal-Core.git
+[submodule "Exti"]
+	path = Exti
+	url = https://github.com/Embedbits/Bsp-Mcal-Exti.git
+[submodule "Crs"]
+	path = Crs
+	url = https://github.com/Embedbits/Bsp-Mcal-Crs.git
+[submodule "Gpio"]
+	path = Gpio
+	url = https://github.com/Embedbits/Bsp-Mcal-Gpio.git
+[submodule "Wwdg"]
+	path = Wwdg
+	url = https://github.com/Embedbits/Bsp-Mcal-Wwdg.git
+[submodule "I2c"]
+	path = I2c
+	url = https://github.com/Embedbits/Bsp-Mcal-I2c.git
+[submodule "Tim"]
+	path = Tim
+	url = https://github.com/Embedbits/Bsp-Mcal-Tim.git
+[submodule "Nvic"]
+	path = Nvic
+	url = https://github.com/Embedbits/Bsp-Mcal-Nvic.git
