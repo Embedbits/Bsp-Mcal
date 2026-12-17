@@ -157,3 +157,21 @@
 [submodule "Cordic"]
 	path = Cordic
 	url = https://github.com/Embedbits/Bsp-Mcal-Cordic.git
+[submodule "Ucpd"]
+	path = Ucpd
+	url = https://github.com/Embedbits/Bsp-Mcal-Ucpd.git
+[submodule "Ccb"]
+	path = Ccb
+	url = https://github.com/Embedbits/Bsp-Mcal-Ccb.git
+[submodule "OtfDec"]
+	path = OtfDec
+	url = https://github.com/Embedbits/Bsp-Mcal-OtfDec.git
+[submodule "Play"]
+	path = Play
+	url = https://github.com/Embedbits/Bsp-Mcal-Play.git
+[submodule "Adf"]
+	path = Adf
+	url = https://github.com/Embedbits/Bsp-Mcal-Adf.git
+[submodule "GfxTim"]
+	path = GfxTim
+	url = https://github.com/Embedbits/Bsp-Mcal-GfxTim.git
