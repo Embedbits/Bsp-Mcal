@@ -88,3 +88,60 @@
 [submodule "Cordic"]
 	path = Cordic
 	url = https://github.com/Embedbits/Bsp-Mcal-Cordic.git
+[submodule "Tamp"]
+	path = Tamp
+	url = https://github.com/Embedbits/Bsp-Mcal-Tamp.git
+[submodule "Ltdc"]
+	path = Ltdc
+	url = https://github.com/Embedbits/Bsp-Mcal-Ltdc.git
+[submodule "LpUsart"]
+	path = LpUsart
+	url = https://github.com/Embedbits/Bsp-Mcal-LpUsart.git
+[submodule "Ospi"]
+	path = Ospi
+	url = https://github.com/Embedbits/Bsp-Mcal-Ospi.git
+[submodule "Rtc"]
+	path = Rtc
+	url = https://github.com/Embedbits/Bsp-Mcal-Rtc.git
+[submodule "Pwr"]
+	path = Pwr
+	url = https://github.com/Embedbits/Bsp-Mcal-Pwr.git
+[submodule "I3c"]
+	path = I3c
+	url = https://github.com/Embedbits/Bsp-Mcal-I3c.git
+[submodule "Pssi"]
+	path = Pssi
+	url = https://github.com/Embedbits/Bsp-Mcal-Pssi.git
+[submodule "Sai"]
+	path = Sai
+	url = https://github.com/Embedbits/Bsp-Mcal-Sai.git
+[submodule "Dts"]
+	path = Dts
+	url = https://github.com/Embedbits/Bsp-Mcal-Dts.git
+[submodule "Dcmi"]
+	path = Dcmi
+	url = https://github.com/Embedbits/Bsp-Mcal-Dcmi.git
+[submodule "Jpeg"]
+	path = Jpeg
+	url = https://github.com/Embedbits/Bsp-Mcal-Jpeg.git
+[submodule "Can"]
+	path = Can
+	url = https://github.com/Embedbits/Bsp-Mcal-Can.git
+[submodule "DbgMcu"]
+	path = DbgMcu
+	url = https://github.com/Embedbits/Bsp-Mcal-DbgMcu.git
+[submodule "LpTim"]
+	path = LpTim
+	url = https://github.com/Embedbits/Bsp-Mcal-LpTim.git
+[submodule "Cec"]
+	path = Cec
+	url = https://github.com/Embedbits/Bsp-Mcal-Cec.git
+[submodule "Comp"]
+	path = Comp
+	url = https://github.com/Embedbits/Bsp-Mcal-Comp.git
+[submodule "Fmc"]
+	path = Fmc
+	url = https://github.com/Embedbits/Bsp-Mcal-Fmc.git
+[submodule "Flash"]
+	path = Flash
+	url = https://github.com/Embedbits/Bsp-Mcal-Flash.git
